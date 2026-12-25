@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic-settings
+langgraph
+langchain-google-genai
+pinecone
+tavily-python
+pymupdf
+certifi
+google-genai
+httpx
+langgraph-checkpoint-sqlite

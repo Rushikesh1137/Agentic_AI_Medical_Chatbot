@@ -1,0 +1,32 @@
+[project]
+name = "agentic-ai-medical-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rushikesh1137", email = "rushikeshpatil.rp7@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "certifi>=2026.11.20",
+    "fastapi>=0.168.4",
+    "google-genai>=3.12.0",
+    "httpx>=0.29.0",
+    "langchain-google-genai>=4.6.1",
+    "langgraph>=1.3.6",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "pinecone>=11.1.0",
+    "pydantic-settings>=2.16.4",
+    "pymupdf>=2.3",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.37",
+    "tavily-python>=0.8.5",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[project.scripts]
+agentic-ai-medical-chatbot = "agentic_ai_medical_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
